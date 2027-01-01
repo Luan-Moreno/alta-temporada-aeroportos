@@ -1,0 +1,20 @@
+# Dados brutos: são baixados por scripts/baixar_vra.py
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Power BI (configuração e cache locais)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Visual customizado
+node_modules/
+.tmp/
+
+# Segredos
+.env
+*.pem
+*.pfx

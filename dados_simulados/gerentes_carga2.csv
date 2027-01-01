@@ -1,0 +1,13 @@
+id_gerente,nome,email,telefone,icao_companhia,cargo,data_referencia
+1,Ana Prado,ana.prado@example.com,(00) 90000-1001,AZU,Gerente,2025-12-01
+2,Bruno Teles,bruno.teles@example.com,(00) 90000-1002,GLO,Gerente,2025-12-01
+3,Carla Nunes,carla.nunes@example.com,(00) 90000-1003,GLO,Gerente,2025-12-01
+4,Diego Farias,diego.farias@example.com,(00) 90000-9999,ACN,Gerente,2025-12-01
+5,Elisa Moura,elisa.moura@example.com,(00) 90000-1005,LAN,Gerente,2025-12-01
+6,Fabio Rezende,fabio.rezende@example.com,(00) 90000-1006,TAP,Gerente,2025-12-01
+7,Gabriela Pires,gabriela.pires@example.com,(00) 90000-1007,AZU,Gerente,2025-12-01
+8,Heitor Lemos,heitor.lemos@example.com,(00) 90000-1008,TAM,Coordenador,2025-12-01
+9,Iris Campos,iris.campos@example.com,(00) 90000-1009,TAM,Coordenador,2025-12-01
+10,Joana Freitas,joana.freitas@example.com,(00) 90000-1010,ACN,Coordenador,2025-12-01
+11,Kleber Dias,kleber.dias@example.com,(00) 90000-1011,LAN,Coordenador,2025-12-01
+13,Marcos Vidal,marcos.vidal@example.com,(00) 90000-1013,TAP,Coordenador,2025-12-01
