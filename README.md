@@ -1,8 +1,19 @@
 # Alta temporada nos aeroportos
 
-🚧 Em desenvolvimento · Microsoft Fabric Warehouse com SQL: dados da ANAC, procedures, SCD 2, RLS, CLS, OLS e mascaramento dinâmico, com globo 3D de rotas no Power BI
+Projeto de portfólio sobre os voos no Brasil em dezembro e janeiro, comparados com o restante do ano, usando dados da ANAC e o Microsoft Fabric. Período: dezembro de 2024 a janeiro de 2026.
 
-Projeto de portfólio sobre os voos no Brasil em dezembro e janeiro, comparados com o restante do ano. Período: dezembro de 2024 a janeiro de 2026.
+## Estado atual
+
+Em desenvolvimento. Por enquanto, o repositório tem só a etapa de ingestão.
+
+| Etapa | Situação |
+|---|---|
+| Download dos voos e dos aeroportos | Pronto |
+| Dados simulados de gerentes, acessos e receita | Pronto |
+| Warehouse no Fabric: staging, modelo estrela e SCD2 | A fazer |
+| Segurança: RLS, CLS, OLS e mascaramento dinâmico | A fazer |
+| Modelo semântico e relatório no Power BI | A fazer |
+| Visual com globo 3D das rotas | A fazer |
 
 ## O que é real e o que é simulado
 
